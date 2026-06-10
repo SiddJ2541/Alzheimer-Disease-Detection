@@ -4,7 +4,6 @@
 
 ![Python](https://img.shields.io/badge/Python-3.10-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.4-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
 
 ---
 
@@ -121,7 +120,3 @@ jupyter notebook notebooks/alzheimers_eda_modeling.ipynb
 Developed as part of 2nd Year B.Tech CSE (AIML) curriculum.
 
 ---
-
-## 📄 License
-
-MIT License — free to use for educational purposes.
